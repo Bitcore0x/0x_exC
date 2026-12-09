@@ -5,6 +5,7 @@ char *RverseCh(char *str,const size_t length);
 int main()<%
 	char str<::> = <%"Hello World"%>;
 	size_t length =Strlen_0(str);
+	char l = *RverseCh(str,length);
 %>
 size_t Strlen_0(const char *str)<%
 	size_t countD= 0;
